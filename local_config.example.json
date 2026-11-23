@@ -1,0 +1,7 @@
+{
+  "pathogen_data_root": "./synthetic_demo_data",
+  "processed_subdir": "processed_data",
+  "cities_subdir": "cities",
+  "climate_subdir": "climate",
+  "counts_weekly": "cities/city_weekly_pathogen_counts.csv"
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the archived software release associated with the article."
+title: "Multi-disease multitask forecasting"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Tan
+    given-names: Qi
+  - family-names: Du
+    given-names: Zhanwei
+repository-code: "https://github.com/tanqi-github/public-multi-disease-multitask"
+keywords:
+  - multitask learning
+  - respiratory pathogens
+  - infectious disease forecasting
+  - transfer learning

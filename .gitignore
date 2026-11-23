@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Never commit local paths, credentials, or restricted surveillance data.
+local_config.json
+private_data/
+restricted_data/
+data_cache/
+*.parquet
+*.rds
+*.pkl
+*.pt
+*.pth
+
+# Generated analysis artefacts are recreated locally.
+output/**
+!output/.gitkeep
+docs/multitask_rate_mae/snapshots/
+
+# Generated manuscript figures (scripts remain tracked).
+docs/paper/figures/plot_figures/**/*.pdf
+docs/paper/figures/plot_figures/**/*.png
+docs/paper/figures/plot_figures/**/*.svg
+docs/paper/figures/plot_figures/**/*.tif
+docs/paper/figures/plot_figures/**/*.tiff
+docs/paper/figures/plot_figures/**/*_source_data.csv

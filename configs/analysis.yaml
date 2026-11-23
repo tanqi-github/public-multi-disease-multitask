@@ -1,0 +1,25 @@
+# Method defaults for within-city temporal interaction analyses.
+
+ccf:
+  max_lag_weeks: 12
+  min_pairwise_obs: 30
+  # Drop weeks where n_tested is below this when counts are joined
+  min_tested: 10
+
+masking:
+  # How to handle missing positivity: drop pairwise / forward-fill limited / none
+  missing: pairwise
+  max_ffill_weeks: 0
+
+climate:
+  merge: left   # pathogen left-join climate on index
+  covariates:
+    - temp_c
+    - rh_pct
+    - wdsp_ms
+    - prcp_mm
+
+output:
+  dir: output
+  figures_subdir: figures
+  tables_subdir: tables

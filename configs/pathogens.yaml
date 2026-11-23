@@ -1,0 +1,74 @@
+# Pathogen sets for temporal multi-disease analyses.
+# Panel columns live in multi-pathogens-data city *_W / *_M CSVs.
+
+all_panel_columns:
+  - IFV
+  - IFV-A
+  - IFV-B
+  - IFV-C
+  - RSV
+  - RSV-A
+  - RSV-B
+  - HPIV
+  - HPIV-1
+  - HPIV-2
+  - HPIV-3
+  - HPIV-4
+  - HCoV
+  - HRV
+  - HAdV
+  - HBoV
+  - HMPV
+  - SARS-CoV-2
+
+# Starter set for cross-correlation / lead-lag (family-level first)
+core:
+  - IFV
+  - RSV
+  - HRV
+  - HAdV
+  - HMPV
+  - HPIV
+
+# Optional second pass when sample size allows
+extended:
+  - IFV
+  - IFV-A
+  - IFV-B
+  - RSV
+  - RSV-A
+  - RSV-B
+  - HRV
+  - HAdV
+  - HMPV
+  - HPIV
+  - HPIV-3
+  - HCoV
+  - HBoV
+  - SARS-CoV-2
+
+# Aligns loosely with Zhang et al. 2025 focus (population ILI multiplex)
+zhang2025_like:
+  - SARS-CoV-2
+  - IFV
+  - HRV
+  - RSV
+
+# Season onset thresholds (positivity rate) — mirrored from data-repo
+# configs/season_thresholds.yaml for convenience; do not treat as sole method.
+season_thresholds:
+  default: 0.08
+  IFV: 0.15
+  IFV-A: 0.15
+  IFV-B: 0.15
+  IFV-C: 0.15
+  RSV: 0.10
+  RSV-A: 0.10
+  RSV-B: 0.10
+  HRV: 0.10
+  HPIV: 0.08
+  HAdV: 0.08
+  HMPV: 0.08
+  HCoV: 0.08
+  HBoV: 0.08
+  SARS-CoV-2: 0.08

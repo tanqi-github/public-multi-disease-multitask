@@ -1,0 +1,31 @@
+# Cities available as weekly/monthly positivity panels under
+# multi-pathogens-data/processed_data/cities/{province}__{city}_{W|M}.csv
+#
+# To add cities: regenerate panels in the data repo, then append here.
+
+default_freq: W
+
+cities:
+  - id: beijing
+    province: 北京市
+    city: 北京市
+    label: Beijing
+  - id: shanghai
+    province: 上海市
+    city: 上海市
+    label: Shanghai
+  - id: guangzhou
+    province: 广东省
+    city: 广州市
+    label: Guangzhou
+  - id: chongqing
+    province: 重庆市
+    city: 重庆市
+    label: Chongqing
+  - id: wuhan
+    province: 湖北省
+    city: 武汉市
+    label: Wuhan
+
+# GSOD climate panels use the same province__city_W.csv naming under climate/
+climate_aligned: true
