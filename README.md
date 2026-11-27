@@ -1,8 +1,6 @@
 # Multi-disease multitask nowcasting
 
-Reproducibility code for *Modelling the dynamics of multiple respiratory pathogens across multiple regions with multitask learning*.
-
-This public repository contains the analysis and modelling code, but **does not contain the restricted respiratory-surveillance records used in the study**. A deterministic, fully synthetic dataset is included solely to test installation and execute the modelling pipeline. Synthetic outputs are not study results and must not be used to verify the numerical values reported in the manuscript.
+Reproducibility code for *Modelling the dynamics of multiple respiratory pathogens across multiple regions with multitask learning*. This public repository contains the analysis and modelling code. 
 
 ## Features
 
@@ -14,9 +12,9 @@ This public repository contains the analysis and modelling code, but **does not 
 - Test whether conclusions change when missing lagged observations are excluded or replaced with training-period means.
 - Compare joint training with six pathogens against joint training with eight pathogens.
 - Reproduce the principal manuscript figures from model outputs.
-- Generate fully synthetic demonstration data and run a fast end-to-end example without access to the study data.
+- 
 
-Weekly positivity is smoothed before modelling using a trailing three-week moving average: the value for a given week is the mean positivity across that week and the two preceding weeks. The code refers to this outcome as **Smooth-3 positivity**. A smoothed value is treated as missing unless all three weekly observations are available, preventing future observations from entering the predictors or outcome.
+Weekly positivity is smoothed before modelling using a trailing three-week moving average: the value for a given week is the mean positivity across that week and the two preceding weeks. The code refers to this outcome as Smooth-3 positivity. A smoothed value is treated as missing unless all three weekly observations are available, preventing future observations from entering the predictors or outcome.
 
 Both the linear and neural models use the preceding three weekly values of the target pathogen (L1--L3) as own-pathogen history. Cross-feature models additionally use L1--L3 from the other pathogens, whereas parameter-sharing models share fitted structure without requiring those other-pathogen measurements as prediction-time inputs.
 
@@ -84,10 +82,6 @@ python scripts/run_multitask_six_vs_eight_on_core6_smooth3_target.py
 ```
 
 These full analyses use the training period 2009--2015 and test period 2016--2019 as encoded in `src/multitask_rate/data.py`.
-
-## Repository and archived versions
-
-GitHub is the development and issue-tracking location. Tagged releases intended to support the article should be archived in Zenodo. Cite the version-specific Zenodo DOI for the exact release used in the article.
 
 ## Licence
 
